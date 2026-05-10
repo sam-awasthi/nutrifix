@@ -1,4 +1,4 @@
-# 🌱 Veggie Tracker
+# 🌱 Nutrifix
 
 A hackathon-ready food tracking app for vegetarians, built with React + Vite + TypeScript.
 
